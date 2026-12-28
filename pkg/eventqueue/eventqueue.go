@@ -20,7 +20,7 @@ const DefaultBufferSize = 1000
 // events.
 //
 // EventQueues also have a configurable, synchronous processor. By default this
-// processor sends events to PagerDuty's events API..
+// processor sends events to PagerDuty's events API.
 //
 // Example usage:
 //

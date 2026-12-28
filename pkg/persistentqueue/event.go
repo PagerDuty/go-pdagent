@@ -12,7 +12,7 @@ const StatusPending = "pending"
 const StatusError = "error"
 const StatusSuccess = "success"
 
-// Event represents an queued or processed event.
+// Event represents a queued or processed event.
 type Event struct {
 	ID           int    `storm:"id,increment"`
 	Key          string `storm:"index"`

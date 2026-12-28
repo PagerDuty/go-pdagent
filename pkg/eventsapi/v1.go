@@ -70,7 +70,7 @@ type ResponseV1 struct {
 	Errors      []string `json:"errors,omitempty"`
 }
 
-// CreateV1 sends an event to explicitly the Events API V1.
+// CreateV1 sends an event explicitly to the Events API V1.
 //
 // Keeping the `create` semantics versus `enqueue` to more closely match the
 // service's own.

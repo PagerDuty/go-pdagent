@@ -41,7 +41,7 @@ A database-backed event queue, used directly by the daemon server.
 
 Events are added to the database as they're enqueued, updated after a response is received from PagerDuty, and used during startup to check for any unsent events. It also powers various operational commands (like `status` and `retry`).
 
-Most of the actual queuing is handled by the `eventqueue` package that `persistentqueue` lleverages.
+Most of the actual queuing is handled by the `eventqueue` package that `persistentqueue` leverages.
 
 ### `eventqueue`
 

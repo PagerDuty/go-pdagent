@@ -45,7 +45,7 @@ func CaptureStdout(f func() error) (string, error) {
 // InitConfigForIntegrationsTesting initializes config for testing pdagent integrations
 // that would normally get set in the `cmd` package init() function.
 func InitConfigForIntegrationsTesting() {
-	// Set defaults that would normally get set using the root command's persistent fllags
+	// Set defaults that would normally get set using the root command's persistent flags
 	viper.SetDefault("address", cmdutil.GetDefaults().Address)
 	viper.SetDefault("pidfile", cmdutil.GetDefaults().Pidfile)
 	viper.SetDefault("secret", cmdutil.GetDefaults().Secret)
