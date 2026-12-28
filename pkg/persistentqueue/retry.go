@@ -1,6 +1,6 @@
 package persistentqueue
 
-// Retries events that are in an error state, either for an routing key or
+// Retries events that are in an error state, either for a routing key or
 // for all events in error if none is provided.
 func (q *PersistentQueue) Retry(routingKey string) (int, error) {
 	var err error

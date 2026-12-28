@@ -113,7 +113,7 @@ func calculateBackoff(try int, maxInterval time.Duration) time.Duration {
 // isRetryable returns true if the corresponding request failed but can be
 // retried.
 //
-// Per documentation this is when the there's a network failure or the response
+// Per documentation this is when there's a network failure or the response
 // status code is 429 or a 5XX.
 func isRetryable(resp *http.Response, err error) bool {
 	if err != nil {
@@ -124,7 +124,7 @@ func isRetryable(resp *http.Response, err error) bool {
 			if e.ErrCode != http2.ErrCodeNo {
 				return true
 			}
-			// Note: If `e.ErrCode` isn't `ErrCodeNo` we intentionally fall
+			// Note: If `e.ErrCode` is `ErrCodeNo` we intentionally fall
 			// through.
 		default:
 			return false
